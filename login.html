@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login - Event Organizer</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #648880 0%, #293f50 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+        }
+        .login-container {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 2.5rem 3rem;
+            border-radius: 16px;
+            width: 350px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            text-align: center;
+        }
+        h2 {
+            margin-bottom: 1.6rem;
+            font-weight: 700;
+            color: #f8ce46;
+            text-shadow: 0 0 8px #f8ce46;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            text-align: left;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            font-size: 1rem;
+        }
+        input {
+            padding: 0.9rem 1rem;
+            margin-bottom: 1.3rem;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            outline: none;
+            transition: box-shadow 0.3s ease;
+        }
+        input:focus {
+            box-shadow: 0 0 8px #f8ce46;
+        }
+        button {
+            padding: 1rem;
+            background-color: #f8ce46;
+            color: #293f50;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #dfbb38;
+        }
+        .forgot-password {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #ddd;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .forgot-password:hover {
+            color: #f8ce46;
+        }
+        @media (max-width: 400px) {
+            .login-container {
+                width: 90%;
+                padding: 2rem 1.5rem;
+            }
+            button {
+                font-size: 1rem;
+                padding: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Login to Event Organizer</h2>
+    <form>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required />
+        
+        <button type="submit">Login</button>
+    </form>
+    <div class="forgot-password">Forgot your password?</div>
+</div>
+
+</body>
+</html>

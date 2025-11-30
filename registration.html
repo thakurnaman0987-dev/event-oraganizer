@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Event Registration</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffd6e8 0%, #9b59b6 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #333;
+        }
+        .registration-container {
+            background: #fff;
+            border-radius: 16px;
+            padding: 2.5rem 3rem;
+            max-width: 450px;
+            width: 90%;
+            box-shadow: 0 5px 18px rgba(109, 89, 158, 0.25);
+        }
+        h2 {
+            text-align: center;
+            color: #7b3b8c;
+            margin-bottom: 1.8rem;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: #5e3e7a;
+        }
+        input, select {
+            padding: 0.85rem 1rem;
+            margin-bottom: 1.3rem;
+            border: 1.8px solid #bca1d6;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+            outline: none;
+        }
+        input:focus, select:focus {
+            border-color: #7b3b8c;
+            box-shadow: 0 0 8px rgba(123, 59, 140, 0.3);
+        }
+        button {
+            padding: 1rem;
+            background-color: #7b3b8c;
+            color: #fff;
+            font-size: 1.15rem;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.25s;
+        }
+        button:hover {
+            background-color: #9c5ebc;
+        }
+        .hint {
+            font-size: 0.85rem;
+            color: #865d99;
+            text-align: center;
+            margin-top: 1.4rem;
+        }
+        @media (max-width: 480px) {
+            .registration-container {
+                padding: 2rem 1.5rem;
+            }
+            input, select, button {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="registration-container">
+    <h2>Event Registration</h2>
+    <form>
+        <label for="fullname">Full Name</label>
+        <input id="fullname" name="fullname" type="text" placeholder="John Doe" required />
+
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="john@example.com" required />
+
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required />
+
+        <label for="event">Select Event</label>
+        <select id="event" name="event" required>
+            <option value="" disabled selected>Select your event</option>
+            <option value="wedding-gala">Winter Wonderland Wedding Gala</option>
+            <option value="corporate-gala">Corporate Gala Night</option>
+            <option value="family-fest">Spring Family Fest</option>
+        </select>
+
+        <button type="submit">Register Now</button>
+    </form>
+    <div class="hint">
+        * We will contact you with confirmation details shortly.
+    </div>
+</div>
+
+</body>
+</html>

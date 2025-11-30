@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Event Organizer Home</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background: #483d8b;
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+            font-weight: 700;
+            font-size: 1.4rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 2rem;
+            padding: 0.3rem 0.8rem;
+            border-radius: 24px;
+            transition: background-color 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #766bab;
+        }
+        .hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 3rem 1rem;
+            background: url('https://images.unsplash.com/photo-1517620423954-83b7f8fdeb77?auto=format&fit=crop&w=1470&q=80') no-repeat center/cover;
+            color: #fff;
+            position: relative;
+        }
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(72, 61, 139, 0.7);
+            z-index: 0;
+        }
+        .hero-content {
+            position: relative;
+            max-width: 600px;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 15px rgba(0,0,0,0.6);
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            text-shadow: 0 0 12px rgba(0,0,0,0.5);
+        }
+        .buttons a {
+            background-color: #ffb347;
+            color: #483d8b;
+            padding: 0.9rem 2rem;
+            margin: 0 0.7rem;
+            font-weight: bold;
+            border-radius: 35px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            box-shadow: 0 6px 12px rgba(255,179,71,0.6);
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            display: inline-block;
+        }
+        .buttons a:hover {
+            background-color: #ff9f00;
+            box-shadow: 0 8px 20px rgba(255,159,0,0.77);
+        }
+        footer {
+            background: #483d8b;
+            color: #fff;
+            text-align: center;
+            padding: 1.2rem 0;
+            font-size: 0.9rem;
+            letter-spacing: 0.05em;
+        }
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            nav a {
+                margin-left: 1rem;
+                padding: 0.4rem 0.7rem;
+                font-size: 0.95rem;
+            }
+            .buttons a {
+                font-size: 1rem;
+                padding: 0.75rem 1.6rem;
+                margin: 0 0.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div>Event Organizer</div>
+    <nav>
+        <a href="login.html">Login</a>
+        <a href="registration.html">Register</a>
+        <a href="about us.html">About Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Event Organizer</h1>
+        <p>Your perfect partner for planning memorable events – weddings, parties, corporate gigs & more.</p>
+        <div class="buttons">
+            <a href="registration.html">Register Now</a>
+            <a href="login.html">Login</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Event Organizer. All rights reserved.
+</footer>
+
+</body>
+</html>
